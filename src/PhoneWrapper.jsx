@@ -3,16 +3,32 @@ import { useLocation } from 'react-router-dom';
 import App from '@/App';
 import * as C from '@styles/CommonStyle';
 import FloatButton from '@assets/main/float.svg';
+import Bg from '@assets/common/background.svg';
 
 export default function PhoneWrapper() {
   const phoneRef = useRef(null);
   const [scrollTop, setScrollTop] = useState(0);
   const location = useLocation();
+  const [phoneBackgroundStyle, setPhoneBackgroundStyle] = useState({
+    backgroundImage: `url(${Bg})`,
+    backgroundSize: 'cover',
+  });
 
   useEffect(() => {
     const handleScroll = () => {
       if (phoneRef.current) {
-        setScrollTop(phoneRef.current.scrollTop);
+        const newScrollTop = phoneRef.current.scrollTop;
+        setScrollTop(newScrollTop);
+
+        // 동적으로 배경 스타일 업데이트
+        if (newScrollTop >= 3500) {
+          setPhoneBackgroundStyle({ backgroundColor: '#2F1711' });
+        } else {
+          setPhoneBackgroundStyle({
+            backgroundImage: `url(${Bg})`,
+            backgroundSize: 'cover',
+          });
+        }
       }
     };
 
@@ -41,8 +57,6 @@ export default function PhoneWrapper() {
 
   const shouldShowFloatButton = ['/','/cast', '/dramaturg', '/sketch'].includes(location.pathname);
 
-  const phoneBackgroundStyle = scrollTop >= 3500 ? { backgroundColor: '#2F1711' } : { backgroundImage: 'url(@assets/common/background.svg)', backgroundSize: 'cover' };
-  
   return (
     <C.Phone ref={phoneRef} style={phoneBackgroundStyle}>
       <App scrollTop={scrollTop} />

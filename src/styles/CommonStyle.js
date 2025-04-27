@@ -54,7 +54,7 @@ export const Phone = styled.div`
     display: none;
   }
   height: 100dvh;
-  background-image: url(${Bg});
+  /* background-image: url(${Bg}); */
   background-size : cover;
 
   -webkit-overflow-scrolling: auto;
