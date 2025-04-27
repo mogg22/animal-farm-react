@@ -8,5 +8,5 @@ export const Space = styled.div`
   flex-direction: column;
   justify-content: space-around;
   flex: 1;
-  min-height: calc(100dvh - 173px);
+  min-height: calc(100svh - 173px);
 `;

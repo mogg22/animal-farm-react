@@ -4,7 +4,7 @@ import Bg from '@assets/common/background.svg';
 export const Page = styled.div`
   @media (min-width: 768px), (hover: hover) and (pointer: fine) {
     width: 100vw;
-    min-height: 100dvh;
+    min-height: 100svh;
     box-sizing: border-box;
     padding: 100px 86px;
     background-image: url(${Bg});
@@ -53,7 +53,7 @@ export const Phone = styled.div`
   &::-webkit-scrollbar {
     display: none;
   }
-  height: 100dvh;
+  height: 100svh;
   /* background-image: url(${Bg}); */
   background-size : cover;
 
@@ -74,7 +74,7 @@ export const Phone = styled.div`
 export const Background = styled.div`
   background-image: url(${Bg});
   background-size : cover;
-  height: 100dvh;
+  height: 100svh;
 
   @media (min-width: 768px), (hover: hover) and (pointer: fine) {
     width: 393px;
