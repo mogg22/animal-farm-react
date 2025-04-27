@@ -19,7 +19,7 @@ export const Page = styled.div`
     -webkit-overflow-scrolling: auto;
 
     @media (min-width: 1300px) {
-      justify-content: space-between;
+      /* justify-content: space-between; */
     }
   }
 `;
