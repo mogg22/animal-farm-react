@@ -4,7 +4,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "@archive/sliderStyle.css";
-import * as I from "@archive/mainStyle";
+import * as I from "@archive/MainStyle";
 
 // import Header from "@components/HeaderNum";
 import archiveData from "@data/archive.json"; // archive.json 파일 임포트
