@@ -27,7 +27,7 @@ const Layout = () => {
   const currentPath = location.pathname;
   const title = titles[currentPath];
   const shouldRenderHeader = !!title;
-  const shouldRenderFooter = currentPath !== '/' && currentPath !== '/*'; 
+  const shouldRenderFooter = currentPath !== '/' && currentPath !== '/*' && currentPath !== '/archive'; 
 
   return (
     <>
