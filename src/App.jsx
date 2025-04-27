@@ -18,7 +18,7 @@ const Layout = () => {
   const titles = {
     '/intro': '공연 소개',
     '/cast': '출연진 소개',
-    '/director': '감독의 말',
+    '/director': '연출의 말',
     '/dramaturg': '드라마터그의 말',
     '/sketch': '디자인 스케치',
     '/archive': '작업 아카이빙',
