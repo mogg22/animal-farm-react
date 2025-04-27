@@ -171,13 +171,16 @@ export const Ground = styled.div`
 export const Author = styled.div`
   width: 100%;
   background-color: #2F1711;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 `
 
 export const CreditWrapper = styled.div`
   display: flex;
   flex-direction: column;
   gap: 4px;
-  padding: 40px 73px;
+  padding: 40px 0;
 `;
 
 export const CreditItem = styled.div`
