@@ -1,0 +1,64 @@
+[
+  {
+    "title": "무대 디자인 노트",
+    "images": ["/images/sketch/stage0.svg"],
+    "content": [
+      "풍선같은 희망, 낙원에 대한 부풀어오른 꿈이 가득한 곳은 마치 어린이집과도 같은 형태라고 생각했습니다.",
+      "잔디와 하늘아래 힘껏 뛰어놀며 발산되는 우리의 생생할 이야기가 관객여러분들께도 닿기를 바랍니다."
+    ],
+    "author": "김시원 (연극원 무대미술과 예술사 20)"
+  },
+  {
+    "title": "조명 디자인 노트",
+    "images": [
+      "/images/sketch/lighting0.svg",
+      "/images/sketch/lighting1.svg",
+      "/images/sketch/lighting2.svg",
+      "/images/sketch/lighting3.svg"
+    ],
+    "content": [],
+    "author": "박세은 (연극원 무대미술과 예술사 22)"
+  },
+  {
+    "title": "의상 디자인 노트",
+    "images": [
+      "/images/sketch/costume0.svg",
+      "/images/sketch/costume1.svg",
+      "/images/sketch/costume2.svg",
+      "/images/sketch/costume3.svg",
+      "/images/sketch/costume4.svg",
+      "/images/sketch/costume5.svg",
+      "/images/sketch/costume6.svg"
+    ],
+    "content": [
+      "동화적이면서 현대적인 동물들을 표현하기위해서 물성(fabric)을 통해 재해석을 시도했습니다."
+    ],
+    "author": "이준민 (연극원 무대미술과 예술사 22)"
+  },
+  {
+    "title": "애니메이션 디자인 노트",
+    "images": [
+      "/images/sketch/animation0.svg",
+      "/images/sketch/animation1.svg"
+    ],
+    "content": [
+      "30초에서 1분이라는 짧은 시간 안에 연극에서 흘러가는 이야기와 메세지를 모두 담아야했습니다.",
+      "하여 제가 생각했을때 가장 중요한 요소들이라고 여겨졌던 사탕 까마귀 돼지 그리고 풍차건물의 폭발 등을 강조하여 함축적으로 보여줄 수 있는 스토리보드를 구상해보았습니다.",
+      "동물들에게 유토피아라는 환상을 심어주어 혼란을 주는 까마귀가 애니메이션 마지막에 화면 밖 우리에게도 사탕을 던지면서 끝이 납니다.",
+      "이 연극에서 최종적으로 내미는 메세지는 ‘유토피아는 존재할 수 없다’ 라고 해석이 되었습니다.",
+      "이는 이야기 속 동물들에게만 해당되는 것이 아닌 객석에 앉은 우리에게 주어지는 메세지라고 생각되어 이러한 연출을 하게되었습니다."
+    ],
+    "author": "황은서 (영상원 애니메이션과 전문사 25)"
+  },
+  {
+    "title": "그래픽 디자인 노트",
+    "images": [
+      "/images/sketch/graphics0.svg",
+      "/images/sketch/graphics1.svg"
+    ],
+    "content": [
+      "여러분들이 살고 있는 지금 여기는 진짜일까요?"
+    ],
+    "author": "남궁민선 (연극원 무대미술과 예술사 21)"
+  }
+]

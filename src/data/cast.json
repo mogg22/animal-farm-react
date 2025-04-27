@@ -1,0 +1,59 @@
+[
+  {
+    "images": [
+      "/images/cast/cast11.png",
+      "/images/cast/cast12.png"
+    ],
+    "cast": "모지스 | 김정현"
+  },
+  {
+    "images": [
+      "/images/cast/cast21.png",
+      "/images/cast/cast22.png"
+    ],
+    "cast": "존스, 나폴레옹 | 박정민"
+  },
+  {
+    "images": [
+      "/images/cast/cast31.png",
+      "/images/cast/cast32.png"
+    ],
+    "cast": "스퀼러 | 지준형"
+  },{
+    "images": [
+      "/images/cast/cast41.png",
+      "/images/cast/cast42.png"
+    ],
+    "cast": "스노볼 | 이도훈 "
+  },{
+    "images": [
+      "/images/cast/cast51.png",
+      "/images/cast/cast52.png"
+    ],
+    "cast": "메이저, 벤자민 | 오정원"
+  },{
+    "images": [
+      "/images/cast/cast61.png",
+      "/images/cast/cast62.png"
+    ],
+    "cast": "복서 | 엄태호"
+  },{
+    "images": [
+      "/images/cast/cast71.png",
+      "/images/cast/cast72.png"
+    ],
+    "cast": "몰리 | 천유진"
+  },{
+    "images": [
+      "/images/cast/cast81.png",
+      "/images/cast/cast82.png"
+    ],
+    "cast": "뮤리얼 | 손하은"
+  },{
+    "images": [
+      "/images/cast/cast91.png",
+      "/images/cast/cast92.png"
+    ],
+    "cast": "꼬꼬 | 곽민주"
+  }
+]
