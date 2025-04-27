@@ -5,7 +5,7 @@ export const Sketch = styled.div`
 `;
 
 export const ItemWrapper = styled.div`
-  margin-bottom: 80px;
+  margin-bottom: 120px;
 `;
 
 export const ImageScrollContainer = styled.div`

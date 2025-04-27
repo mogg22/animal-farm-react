@@ -20,7 +20,6 @@ export default function PhoneWrapper() {
         const newScrollTop = phoneRef.current.scrollTop;
         setScrollTop(newScrollTop);
 
-        // 동적으로 배경 스타일 업데이트
         if (newScrollTop >= 3500) {
           setPhoneBackgroundStyle({ backgroundColor: '#2F1711' });
         } else {
