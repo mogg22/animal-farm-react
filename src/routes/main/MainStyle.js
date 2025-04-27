@@ -1,6 +1,6 @@
 import styled, { keyframes } from 'styled-components';
 import LogoImg from '@assets/main/logo.svg';
-import Field1Img from '@assets/main/field1.svg';
+import Field1Img from '@assets/main/field1.png';
 import Field2Img from '@assets/main/field2.png';
 import WindwingImg from '@assets/main/windwing.svg';
 import WindbodyImg from '@assets/main/windbody.svg';

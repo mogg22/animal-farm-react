@@ -1,7 +1,7 @@
 [
   {
     "title": "무대 디자인 노트",
-    "images": ["/images/sketch/stage0.svg"],
+    "images": ["/images/sketch/무대디자인0.jpg"],
     "content": [
       "풍선같은 희망, 낙원에 대한 부풀어오른 꿈이 가득한 곳은 마치 어린이집과도 같은 형태라고 생각했습니다.",
       "잔디와 하늘아래 힘껏 뛰어놀며 발산되는 우리의 생생할 이야기가 관객여러분들께도 닿기를 바랍니다."
@@ -11,10 +11,10 @@
   {
     "title": "조명 디자인 노트",
     "images": [
-      "/images/sketch/lighting0.svg",
-      "/images/sketch/lighting1.svg",
-      "/images/sketch/lighting2.svg",
-      "/images/sketch/lighting3.svg"
+      "/images/sketch/조명디자인0.jpg",
+      "/images/sketch/조명디자인1.jpg",
+      "/images/sketch/조명디자인2.jpg",
+      "/images/sketch/조명디자인3.jpg"
     ],
     "content": [],
     "author": "박세은 (연극원 무대미술과 예술사 22)"
@@ -22,13 +22,13 @@
   {
     "title": "의상 디자인 노트",
     "images": [
-      "/images/sketch/costume0.svg",
-      "/images/sketch/costume1.svg",
-      "/images/sketch/costume2.svg",
-      "/images/sketch/costume3.svg",
-      "/images/sketch/costume4.svg",
-      "/images/sketch/costume5.svg",
-      "/images/sketch/costume6.svg"
+      "/images/sketch/의상디자인0.jpg",
+      "/images/sketch/의상디자인1.jpg",
+      "/images/sketch/의상디자인2.jpg",
+      "/images/sketch/의상디자인3.jpg",
+      "/images/sketch/의상디자인4.jpg",
+      "/images/sketch/의상디자인5.jpg",
+      "/images/sketch/의상디자인6.jpg"
     ],
     "content": [
       "동화적이면서 현대적인 동물들을 표현하기위해서 물성(fabric)을 통해 재해석을 시도했습니다."
@@ -38,8 +38,8 @@
   {
     "title": "애니메이션 디자인 노트",
     "images": [
-      "/images/sketch/animation0.svg",
-      "/images/sketch/animation1.svg"
+      "/images/sketch/애니메이션0.jpg",
+      "/images/sketch/애니메이션1.jpg"
     ],
     "content": [
       "30초에서 1분이라는 짧은 시간 안에 연극에서 흘러가는 이야기와 메세지를 모두 담아야했습니다.",
