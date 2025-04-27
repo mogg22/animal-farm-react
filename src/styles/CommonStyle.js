@@ -16,6 +16,8 @@ export const Page = styled.div`
     justify-content: center;
     align-items: center;
 
+    -webkit-overflow-scrolling: auto;
+
     @media (min-width: 1300px) {
       justify-content: space-between;
     }
@@ -54,6 +56,8 @@ export const Phone = styled.div`
   height: 100dvh;
   background-image: url(${Bg});
   background-size : cover;
+
+  -webkit-overflow-scrolling: auto;
 
   @media (min-width: 768px), (hover: hover) and (pointer: fine) {
     width: 393px;
@@ -96,8 +100,8 @@ export const Area = styled.div`
 
 export const Float = styled.div`
   position: fixed;
-  bottom: 20px;
-  right: 25px;
+  bottom: 15px;
+  right: 15px;
   cursor: pointer;
   z-index: 999;
 `;

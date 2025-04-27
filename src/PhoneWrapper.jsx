@@ -41,8 +41,10 @@ export default function PhoneWrapper() {
 
   const shouldShowFloatButton = ['/','/cast', '/dramaturg', '/sketch'].includes(location.pathname);
 
+  const phoneBackgroundStyle = scrollTop >= 3500 ? { backgroundColor: '#2F1711' } : { backgroundImage: 'url(@assets/common/background.svg)', backgroundSize: 'cover' };
+  
   return (
-    <C.Phone ref={phoneRef}>
+    <C.Phone ref={phoneRef} style={phoneBackgroundStyle}>
       <App scrollTop={scrollTop} />
       {shouldShowFloatButton && (
         <C.Float onClick={scrollToTop}>
