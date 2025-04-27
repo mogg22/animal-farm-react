@@ -4,7 +4,7 @@ import Bg from '@assets/common/background.svg';
 export const Page = styled.div`
   @media (min-width: 768px), (hover: hover) and (pointer: fine) {
     width: 100vw;
-    min-height: 100svh;
+    height: 100svh;
     box-sizing: border-box;
     padding: 100px 86px;
     background-image: url(${Bg});
