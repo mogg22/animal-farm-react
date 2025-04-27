@@ -82,7 +82,6 @@ export default function Home({ scrollTop }) {
             <T.Title>동물농장 teaser_</T.Title>
             <video
               ref={videoRef}
-              muted
               playsInline
               preload="auto"
               onClick={() => {
