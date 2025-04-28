@@ -1,7 +1,7 @@
 import styled, { keyframes } from 'styled-components';
 import LogoImg from '@assets/main/logo.svg';
 import Field1Img from '@assets/main/field1.png';
-import Field2Img from '@assets/main/field2.png';
+import Field3Img from '@assets/main/field3.png';
 import WindwingImg from '@assets/main/windwing.svg';
 import WindbodyImg from '@assets/main/windbody.svg';
 import BoardImg from '@assets/main/board.svg';
@@ -38,20 +38,20 @@ export const FieldWrapper = styled.div``
 
 export const Field = styled.div`
   width: 100vw;
-  padding-top: calc(265 / 393 * 100%);
-  background-image: url(${Field2Img});
+  padding-top: calc(200 / 393 * 100%);
+  background-image: url(${Field3Img});
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   position: sticky;
   z-index: 1;
-  top: calc(100vh - (100vw * (265 / 393)));
+  top: calc(100vh - (100vw * (200 / 393)));
 
   @media (hover: hover) and (pointer: fine), screen and (min-width: 768px) {
     width: 393px;
-    top: calc(100vh - 265px);
+    top: calc(100vh - 199px);
     @media (min-height: 852px) {
-      top: calc(852px - 265px);
+      top: calc(852px - 199px);
     }
   }
 `
@@ -60,12 +60,12 @@ export const Wind = styled.div`
   width: 192px;
   height: 170px;
   position: sticky;
-  top: calc(100vh - 440px);
+  top: calc(100vh - 380px);
   opacity: ${(props) => props.opacity || 0};
   @media (hover: hover) and (pointer: fine), screen and (min-width: 768px) {
-    top: calc(100vh - 440px);
+    top: calc(100vh - 380px);
     @media (min-height: 852px) {
-      top: 410px;
+      top: 470px;
     }
   }
 `
