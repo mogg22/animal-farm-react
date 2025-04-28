@@ -29,9 +29,10 @@ export const Logo = styled.div`
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  position: sticky;
-  top: 62px;
-  opacity: ${(props) => props.opacity || 0};
+  /* position: sticky; */
+  /* top: 62px; */
+  margin-top: 70px;
+  /* opacity: ${(props) => props.opacity || 0}; */
 `
 
 export const FieldWrapper = styled.div``
@@ -96,7 +97,7 @@ export const Windbody = styled.div`
 `
 
 export const ViedoArea = styled.div`
-  padding: 300px 0;
+  padding: 450px 0 300px;
 `
 
 export const Board = styled.div`

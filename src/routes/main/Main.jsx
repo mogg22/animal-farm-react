@@ -71,7 +71,7 @@ export default function Home({ scrollTop }) {
   return (
 
       <M.Main>
-        <M.Logo style={{ opacity }} />
+        <M.Logo />
         <M.Wind style={{ opacity }}>
           <M.Windwing />
           <M.Windbody />
