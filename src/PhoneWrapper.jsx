@@ -1,11 +1,13 @@
 import { useState, useRef, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import App from '@/App';
 import * as C from '@styles/CommonStyle';
 import FloatButton from '@assets/main/float.svg';
 import Bg from '@assets/common/background.svg';
 
 export default function PhoneWrapper() {
+  const navigate = useNavigate();
   const phoneRef = useRef(null);
   const [scrollTop, setScrollTop] = useState(0);
   const location = useLocation();
@@ -44,7 +46,12 @@ export default function PhoneWrapper() {
 
   useEffect(() => {
     if (phoneRef.current) {
-      phoneRef.current.scrollTop = 0;
+      if (location.state && typeof location.state.scrollTop === 'number') {
+        phoneRef.current.scrollTo({ top: location.state.scrollTop });
+        navigate(location.pathname, { replace: true });
+      } else {
+        phoneRef.current.scrollTop = 0;
+      }
     }
   }, [location.pathname]);
 
