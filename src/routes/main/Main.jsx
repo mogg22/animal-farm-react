@@ -100,7 +100,7 @@ export default function Home({ scrollTop }) {
                 pointerEvents: 'auto',
               }}
             >
-              <source src="https://4pzqtrnys04q2xcg.public.blob.vercel-storage.com/sample-video-2YF4GElfdmJ4nQwHepf14xgcLT3s7w.mp4" type="video/mp4" />
+              <source src="/video/sample-video.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </M.ViedoArea>
